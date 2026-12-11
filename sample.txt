@@ -1,0 +1,12 @@
+Project: Morse onboarding rewrite
+
+Owner: Priya Nair (content), reviewed by Dev Anand (product).
+
+Goal: cut the five-step onboarding to three steps before the public launch.
+
+Deadline: the copy is due on 18 December 2026, and the build is due on
+9 January 2027.
+
+Open question: whether step 3 should show the last ingest status.
+
+Budget: not set. Priya asked for a number by 15 December.
